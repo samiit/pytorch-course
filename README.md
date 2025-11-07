@@ -1,2 +1,2 @@
-# pytorch-course
+# Pytorch Course
 Udemy course progress
